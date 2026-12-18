@@ -1,0 +1,32 @@
+{
+  "id": "./shop2.html",
+  "name": "Don Kebab · Shop 2",
+  "short_name": "Don Kebab 2",
+  "description": "Sales, items sold, cash count, stock and profit for Don Kebab Shop 2.",
+  "start_url": "./shop2.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EEF0EC",
+  "theme_color": "#E8590C",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
